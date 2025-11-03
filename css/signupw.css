@@ -1,0 +1,77 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  img{
+    display: block;
+    margin: 0 auto;
+    width: 400px;
+    height: 300px;
+  }
+  
+  .container {
+    max-width: 1000px;
+    margin: 10px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  h2 {
+    text-align: center;
+    color: #007bff;
+  }
+  
+  .form-group {
+    margin-bottom: 20px;
+  }
+  
+  label {
+    display: block;
+    font-weight: bold;
+  }
+  
+  input[type="text"],
+  input[type="email"],
+  input[type="password"],
+  textarea,
+  input[type="tel"],
+  input[type="number"],
+  input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+
+  
+  #error-message {
+    color: red;
+  }
+  .social-button {
+    background-color: #007bff;
+    padding: 10px;
+    color: #fff;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 35px;
+    width: 75%;
+    text-align: center;
+    left: auto;
+  }
+  a{
+    text-decoration: none;
+    color: #fff;
+  }
+  .social-button:hover {
+    background-color: #2d4373; /* Darker shade of Facebook blue on hover */
+  }
+  
+ 
+  
+  

@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  img{
+    display: block;
+    margin: 0 auto;
+    width: 700px;
+    height: 350px;
+    padding: 50px;
+
+    
+  }
+  header {
+    background-color: #0453ad;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+  }
+  
+  .container {
+    width: 80%;
+    margin: 20px auto;
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .profile-info, .settings {
+    flex: 1;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+  }
+  
+  .settings {
+    margin-left: 20px;
+  }
+  
+  
+  h2{
+    color: #007bff;
+  }
+  .social-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 10px;
+    width: 300x;
+  }
+  a{
+    text-decoration: none;
+    color: #fff;
+  }
+
+  .social-button:hover {
+    background-color: #2d4373; /* Darker shade of Facebook blue on hover */
+  }

@@ -1,0 +1,82 @@
+       <!DOCTYPE html>
+       <html>
+       <head>
+        <meta charset='utf-8'>
+        <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+        <title>Page Title</title>
+        <meta name='viewport' content='width=device-width, initial-scale=1'>
+        <link rel='stylesheet' type='text/css' media='screen' href='../css/signupw.css'>
+        <script src='../javascript/signupw.js'></script>
+      
+  </head>
+  <body>
+    
+    <div class="container">
+      <img src="../image/kk.jpg">
+      <form id="signup-form"  target="_blank" method="post">
+        <h2>Sign Up As Worker</h2>
+        <div class="form-group">
+          <label for="firstname">First Name:</label>
+          <input type="text" id="firstname" name="firstname" required>
+        </div>
+        <div class="form-group">
+          <label for="lastname">Last Name:</label>
+          <input type="text" id="lastname" name="lastname" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+          <label for="password">Password:</label>
+          <input type="password" id="password" name="password" required>
+        </div>
+        <div class="form-group">
+          <label for="experience">Experience:</label>
+          <textarea id="experience" name="experience" required></textarea>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone:</label>
+          <input type="tel" id="phone" name="phone" required>
+        </div>
+        <div class="form-group">
+          <label for="address">Address:</label>
+          <textarea id="address" name="address" required></textarea>
+        </div>
+        <div class="form-group">
+          <label for="jobtitle">Job Title:</label>
+          <input type="text" id="jobtitle" name="jobtitle" required>
+        </div>
+        <div class="form-group">
+          <label for="age">Age:</label>
+          <input type="number" id="age" name="age" min="18" required>
+        </div>
+        <div class="form-group">
+          <label>Date of Birth:</label>
+          <div>
+            <input type="number" id="year" name="year" placeholder="Year" min="1900" max="2022" required>
+            <input type="number" id="month" name="month" placeholder="Month" min="1" max="12" required>
+            <input type="number" id="day" name="day" placeholder="Day" min="1" max="31" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="nationalid">National ID:</label>
+          <input type="text" id="nationalid" name="nationalid" required>
+        </div>
+        <div class="form-group">
+          <label for="file">Upload File for Experience:</label>
+          <input type="file" id="file" name="file" accept=".pdf,.doc,.docx,.txt" required>
+        </div>
+        <div class="social-button">
+          <a href="#"id="signup" class="social-button">SignUP</a>
+        </div>
+        
+      </form>
+
+      <p id="message"></p>
+    </div>
+    
+ 
+    
+  </body>
+  </html>
